@@ -9,14 +9,14 @@ header:
 excerpt: >
   A personal portfolio of technical tutorials and essays on career, technology, and productivity.<br />
 feature_row:
-  - image_path: /assets/images/space-nuclear-llm/main-hybrid.png
-    alt: "..."
+  - image_path: /assets/images/ai-fiction/main-orchard-wireframe.png
+    alt: "A sepia-toned illustration of an orchard beside a lake."
     title: "Featured Story"
-    excerpt: "The unserious economics of an AGI revolution."
-    url: "/essay/industrial-revolution-llm/"
+    excerpt: "Reality, World Models, and Everything."
+    url: "/essay/world-models-reality-ai/"
     btn_class: "btn--primary"
     btn_label: "Read"
-  - image_path: /assets/images/artificial-empathy/main.png
+  - image_path: assets/images/naming-reality/Naming-figure-iceberg-thumbnail.png
     alt: "writing"
     title: "Essays"
     excerpt: "Essays on technology, software development, and work environment."

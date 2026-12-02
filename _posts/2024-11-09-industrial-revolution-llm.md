@@ -26,7 +26,7 @@ We keep hearing about the impending moment when humanity achieves Artificial Gen
 
 However, humanity has been steadily progressing in economic growth, cultural enrichment, and advances in global health for millennia without AGI or ASI. Anticipating the continuation of that progress is not much of a prediction.
 
-Several LLM advocates may argue this time is different because we have not seen anything like what is coming, begging the question of how much they have learned about technological progress in the past 60 years.
+Several LLM advocates may argue this time is different because we have not seen anything like what is coming. That argument begs the question of how much they have learned about technological progress in the past 60 years.
 
 Spend a few hours learning about the last industrial revolution - the digital one in the 1960s - and it becomes clear that AGI and ASI would only create evolutionary automation plays in the long wake of those revolutionary waves.
 
@@ -54,7 +54,7 @@ While major economic theories may have been proven flawed in light of new develo
 
 For example, the [labor theories of value](https://www.investopedia.com/terms/l/labor-theory-of-value.asp) prevalent in the 18th century anchored the value of goods to the number of hours spent producing those goods. Those theories were laid to waste during the [2nd industrial revolution](https://www.history.com/news/second-industrial-revolution-advances), but engineering effort (which can be measured in hours) and energy utilization (a direct measure of work) still play a significant role in determining the value of goods.
 
-On the opposite side of still-relevant theories, revolutions create new lines of sight to previously impossible economic concepts. A great example is the creation of the Internet, which made [network effects](https://en.wikipedia.org/wiki/Network_effect) possible and supported the creation of the [platform economy](https://en.wikipedia.org/wiki/Platform_economy).
+On the opposite side of still-relevant theories, revolutions create lines of sight to new economic concepts. A great example is the creation of the Internet, which made [network effects](https://en.wikipedia.org/wiki/Network_effect) possible and supported the creation of the [platform economy](https://en.wikipedia.org/wiki/Platform_economy).
 
 Either through old or new theories, the problem for AI revolutionaries is not one of predicting the future but one of understanding the economics of why [society may not always value technological advancement above all else](https://www.bbc.com/future/article/20190712-apollo-in-50-numbers-the-cost#:~:text=Was%20the%20%2425bn%20spent%20putting%20men%20on%20the%20Moon%20money%20well%20spent%3F%20Not%20according%20to%20American%20tax%20payers%20in%201967.).
 
